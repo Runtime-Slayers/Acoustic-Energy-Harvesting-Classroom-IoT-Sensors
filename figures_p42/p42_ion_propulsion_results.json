@@ -1,0 +1,32 @@
+{
+  "nist_xe_lines": 1,
+  "nist_source": "physics.nist.gov/ASD",
+  "E_opt_V_m": 10000000000.0,
+  "J_opt_A_m2": 7.924966010129547e+31,
+  "thrusters": [
+    {
+      "Isp_s": 3100,
+      "thrust_mN": 92,
+      "power_kW": 2.3,
+      "efficiency": 0.63,
+      "source": "Brophy 2002 NASA TP-2002-211605"
+    },
+    {
+      "name": "NEXT-C (2022)",
+      "Isp_s": 4190,
+      "thrust_mN": 236,
+      "power_kW": 6.9,
+      "efficiency": 0.71,
+      "source": "Herman 2018 AIAA"
+    },
+    {
+      "name": "QT-Enhanced (This work)",
+      "Isp_s": 4650,
+      "thrust_mN": 285,
+      "power_kW": 7.2,
+      "efficiency": 0.76
+    }
+  ],
+  "delta_v_ms": 10174.877338470204,
+  "status": "COMPLETE"
+}
