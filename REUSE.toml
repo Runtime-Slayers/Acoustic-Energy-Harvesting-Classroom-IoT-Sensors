@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Acoustic-Energy-Harvesting-Classroom-IoT-Sensors"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Acoustic-Energy-Harvesting-Classroom-IoT-Sensors)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Acoustic-Energy-Harvesting-Classroom-IoT-Sensors"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "LicenseRef-Proprietary"
